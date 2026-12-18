@@ -84,6 +84,48 @@ $projects = array(
     ),
     array(
         'number' => '04',
+        'title' => 'Web and Mobile-Based Election System for CSG and SBO',
+        'category' => 'Capstone Project',
+        'type' => 'group',
+        'description' => 'A web and mobile election system for Central Student Government and Student Body Organization elections at Opol Community College. It covers voter and candidate management, facial verification, mobile voting, vote counting, election monitoring, candidate information, reports, and audit trails.',
+        'objective' => 'Support campus election operations with a digital workflow for managing voters and candidates, casting ballots, and reviewing election results.',
+        'focus' => 'Bring election administration, mobile voting, verification, monitoring, and record keeping into one system.',
+        'approach' => 'The capstone describes web and mobile tools for voter and candidate management, facial verification, mobile voting, automated vote counting, election monitoring, reporting, and audit trails.',
+        'features' => array('Voter and candidate management with candidate profiles and campaign information', 'Facial verification and mobile voting', 'Automated vote counting and election monitoring', 'Reports and audit trails'),
+        'status' => 'The capstone report records a SUS score of 79.5. Its manual-versus-system timing comparison is approximate, not a controlled like-for-like benchmark.',
+        'learning' => 'The project brings election tasks into a digital workflow. Its evaluation should be interpreted carefully: the report notes that the manual-versus-system timing comparison was approximate and not controlled or like-for-like.',
+        'contributions' => array(
+            array('member' => 'Capstone Team', 'role' => 'Project Team', 'contribution' => 'Designed, documented, and evaluated the election system described in the capstone report.'),
+        ),
+        'technologies' => array('Web Platform', 'Mobile Voting', 'Facial Verification'),
+        'image' => 'OccElection.jpeg',
+        'year' => '2026',
+        'featured' => true
+    ),
+    array(
+        'number' => '05',
+        'title' => 'AgriSense: An IoT-Based Automated Irrigation System',
+        'category' => 'Research Project',
+        'type' => 'group',
+        'description' => 'An ESP32-based irrigation prototype for sustainable crop farming that combines scheduled watering with rain detection to avoid unnecessary irrigation.',
+        'objective' => 'Automate irrigation scheduling and reduce watering when rain is detected.',
+        'focus' => 'Use soil-moisture monitoring, a real-time clock, and rain detection to control a water pump for crop irrigation.',
+        'approach' => 'An ESP32 prototype combines a DS3231 real-time clock, soil-moisture and rain sensors, and a relay-controlled pump. The report describes scheduled watering at 5:30 AM and skipping irrigation when rain is detected.',
+        'features' => array('Scheduled irrigation using a real-time clock', 'Soil-moisture monitoring', 'Rain-detection override to skip watering', 'Relay-controlled water pump'),
+        'status' => 'Research prototype described in the project report.',
+        'learning' => 'The project explores how sensor inputs and a scheduled controller can coordinate irrigation, while using rain detection to avoid watering during rainfall.',
+        'contributions' => array(
+            array('member' => 'Ann Jelie Dalde', 'role' => 'System Analyst', 'contribution' => 'Helped organize the project requirements and describe the irrigation workflow and system features.'),
+            array('member' => 'Claire Justine Cabilao', 'role' => 'Technical Writer', 'contribution' => 'Helped organize and explain the research project and its prototype.'),
+            array('member' => 'Dhelay Mae Laid', 'role' => 'Project Manager', 'contribution' => 'Helped coordinate project activities and monitor progress.'),
+        ),
+        'technologies' => array('ESP32', 'Arduino', 'DS3231 RTC', 'Soil-Moisture Sensor', 'Rain Sensor', 'Relay-Controlled Pump'),
+        'image' => 'Agrisense.jpeg',
+        'year' => '2026',
+        'featured' => true
+    ),
+    array(
+        'number' => '06',
         'title' => 'ESP32 Experiments',
         'category' => 'Individual Experiments',
         'type' => 'individual',
@@ -271,7 +313,7 @@ $projects = array(
 
                 <div class="projects-intro-bottom">
                     <span>DEVHUB CREATIVE TEAM</span>
-                    <span>01 — 04 / PROJECT COLLECTION</span>
+                    <span>01 — 05 / PROJECT COLLECTION</span>
                 </div>
 
             </div>
@@ -323,7 +365,7 @@ $projects = array(
                         aria-pressed="true"
                     >
                         All Projects
-                        <span>04</span>
+                        <span>05</span>
                     </button>
 
                     <button
@@ -333,7 +375,7 @@ $projects = array(
                         aria-pressed="false"
                     >
                         Group Projects
-                        <span>03</span>
+                        <span>04</span>
                     </button>
 
                     <button
@@ -357,7 +399,7 @@ $projects = array(
                 <?php foreach ($projects as $project) : ?>
                     <?php
                     $is_app_image = $project['image'] === 'app.jpeg';
-                    $is_showcase_image = $is_app_image || $project['image'] === 'alub.png';
+                    $is_showcase_image = $is_app_image || $project['image'] === 'alub.png' || $project['image'] === 'OccElection.jpeg';
                     ?>
 
                     <article

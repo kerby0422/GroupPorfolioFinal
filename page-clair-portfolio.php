@@ -961,6 +961,15 @@ $kp_images = trailingslashit(get_stylesheet_directory_uri()) . 'assets/images/';
         background: #fff;
     }
 
+    .kerby-portfolio .kp-certificate-image {
+        grid-column: 1 / -1;
+        width: 100%;
+        max-height: 620px;
+        object-fit: contain;
+        background: var(--kp-cream);
+        border: 1px solid var(--kp-border);
+    }
+
     .kerby-portfolio .kp-certificate-icon {
         display: grid;
         width: 72px;
@@ -969,7 +978,7 @@ $kp_images = trailingslashit(get_stylesheet_directory_uri()) . 'assets/images/';
         background: var(--kp-black);
         color: var(--kp-orange);
         font-family: Consolas, Monaco, monospace;
-        font-size: 22px;
+        font-size: 15px;
         font-weight: 900;
     }
 
@@ -1715,23 +1724,23 @@ $kp_images = trailingslashit(get_stylesheet_directory_uri()) . 'assets/images/';
 
                     <div class="kp-project-image project-image-showcase">
 
-                        <img class="project-image-contain" src="<?php echo esc_url($kp_images . 'alub.png'); ?>" alt="PTA Accounting and Membership System for Alubijid National Comprehensive High School" loading="lazy" decoding="async">
+                        <img class="project-image-contain" src="<?php echo esc_url($kp_images . 'OccElection.jpeg'); ?>" alt="Web and mobile-based student election system for Opol Community College" loading="lazy" decoding="async">
 
-                        <div class="kp-project-overlay"><span class="kp-project-category">WEB APPLICATION</span><span class="kp-project-index">PROJECT_02</span></div>
+                        <div class="kp-project-overlay"><span class="kp-project-category">WEB &amp; MOBILE SYSTEM</span><span class="kp-project-index">PROJECT_02</span></div>
 
                     </div>
 
                     <div class="kp-project-info">
 
-                        <div class="kp-project-meta"><span>GROUP PROJECT</span><span>IN PROGRESS</span></div>
+                        <div class="kp-project-meta"><span>CAPSTONE PROJECT</span><span>STUDENT ELECTIONS</span></div>
 
-                        <h3>PTA Accounting and Membership System</h3>
+                        <h3>Web and Mobile-Based Election System</h3>
 
-                        <p>A responsive system for managing PTA membership, student and guardian information, contributions, finances, announcements, and reports at Alubijid National Comprehensive High School.</p>
+                        <p>A capstone system for Central Student Government and Student Body Organization elections at Opol Community College. It covers voter and candidate management, facial verification, mobile voting, vote counting, election monitoring, candidate information, reports, and audit trails. The paper reports a SUS score of 79.5; its manual-versus-system timing comparison is approximate, not a controlled like-for-like benchmark.</p>
 
-                        <div class="kp-project-role"><strong>Technical Writer contribution:</strong> Helping explain the system's purpose, features, and management of membership and financial records.</div>
+                        <div class="kp-project-role"><strong>Technical Writer contribution:</strong> Organizing and explaining the project goals, election workflow, system features, and evaluation findings for readers.</div>
 
-                        <div class="kp-project-stack"><span>Membership</span><span>Contributions</span><span>Financial Records</span><span>Reports</span></div>
+                        <div class="kp-project-stack"><span>Voter Management</span><span>Facial Verification</span><span>Mobile Voting</span><span>Reports &amp; Audit Trails</span></div>
 
                     </div>
 
@@ -1741,25 +1750,25 @@ $kp_images = trailingslashit(get_stylesheet_directory_uri()) . 'assets/images/';
 
                 <article class="kp-project-card">
 
-                    <div class="kp-project-image project-image-showcase project-image-app">
+                    <div class="kp-project-image project-image-showcase">
 
-                        <img class="project-image-contain" src="<?php echo esc_url($kp_images . 'app.jpeg'); ?>" alt="Pet Adoption Application" loading="lazy" decoding="async">
+                        <img class="project-image-contain" src="<?php echo esc_url($kp_images . 'Agrisense.jpeg'); ?>" alt="AgriSense ESP32-based automated irrigation prototype with rain detection" loading="lazy" decoding="async">
 
-                        <div class="kp-project-overlay"><span class="kp-project-category">PET ADOPTION</span><span class="kp-project-index">PROJECT_03</span></div>
+                        <div class="kp-project-overlay"><span class="kp-project-category">RESEARCH PROJECT</span><span class="kp-project-index">PROJECT_03</span></div>
 
                     </div>
 
                     <div class="kp-project-info">
 
-                        <div class="kp-project-meta"><span>GROUP PROJECT</span><span>MOBILE APPLICATION</span></div>
+                        <div class="kp-project-meta"><span>SMART AGRICULTURE</span><span>IRRIGATION</span></div>
 
-                        <h3>Pet Adoption Application</h3>
+                        <h3>AgriSense: Automated Irrigation System</h3>
 
-                        <p>A mobile application that helps prospective adopters discover pets and begin the adoption process.</p>
+                        <p>An ESP32-based irrigation prototype for sustainable crop farming. It uses soil-moisture and rain sensors with a real-time clock to schedule watering and skip irrigation when rain is detected.</p>
 
-                        <div class="kp-project-role"><strong>Technical Writer contribution:</strong> Organizing clear information about the application and its pet adoption process.</div>
+                        <div class="kp-project-role"><strong>Technical Writer contribution:</strong> Organizing and explaining the project goals, irrigation workflow, sensor functions, and prototype features for readers.</div>
 
-                        <div class="kp-project-stack"><span>Laravel</span><span>React Native</span></div>
+                        <div class="kp-project-stack"><span>ESP32</span><span>Arduino</span><span>DS3231 RTC</span><span>Soil-Moisture Sensor</span><span>Rain Sensor</span></div>
 
                     </div>
 
@@ -1811,21 +1820,28 @@ $kp_images = trailingslashit(get_stylesheet_directory_uri()) . 'assets/images/';
 
             <h2 class="kp-heading" id="kp-certificates-title">Learning beyond <span>the classroom.</span></h2>
 
-            <p class="kp-description">This section is reserved for verified certificates or learning milestones when there are items to share.</p>
+            <p class="kp-description">A certificate recognizing my participation in the 2026 Information Technology Research Conference.</p>
 
             <div class="kp-certificate-box">
 
-                <div class="kp-certificate-icon" aria-hidden="true">05</div>
+                <img
+                    class="kp-certificate-image"
+                    src="<?php echo esc_url($kp_images . 'ClaireCertificate.jpeg'); ?>"
+                    alt="Certificate of participation awarded to Claire Justine V. Cabilao for ITRC ONE 2026 at Opol Community College"
+                    loading="lazy"
+                    decoding="async">
+
+                <div class="kp-certificate-icon" aria-hidden="true">ITRC</div>
 
                 <div class="kp-certificate-content">
 
-                    <span>CONTINUOUS DEVELOPMENT</span>
+                    <span>CERTIFICATE OF PARTICIPATION · 2026</span>
 
-                    <h3>My Learning Journey</h3>
+                    <h3>ITRC ONE: The 1st Information Technology Research Conference</h3>
 
-                    <p>I continue to practice research, organize project content, and refine written explanations through academic and group project work.</p>
+                    <p>Recognized for active participation in the conference at Opol Community College on December 18, 2026.</p>
 
-                    <p>No certificates or awards are listed here at this time. Verified details can be added when available.</p>
+                    <p>Conference theme: “Code for Community: Empowering Local Progress Through IT Research.”</p>
 
                 </div>
 

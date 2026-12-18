@@ -525,9 +525,23 @@ $kp_images = trailingslashit( get_stylesheet_directory_uri() ) . 'assets/images/
                 </article>
 
                 <article class="kp-project-card">
+                    <div class="kp-project-image project-image-showcase">
+                        <img class="project-image-contain" src="<?php echo esc_url( $kp_images . 'Agrisense.jpeg' ); ?>" alt="AgriSense ESP32-based automated irrigation prototype with rain detection" loading="lazy" decoding="async">
+                        <div class="kp-project-overlay"><span class="kp-project-category">SMART AGRICULTURE</span><span class="kp-project-index">PROJECT_04</span></div>
+                    </div>
+                    <div class="kp-project-info">
+                        <div class="kp-project-meta"><span>RESEARCH PROJECT</span><span>IRRIGATION SYSTEM</span></div>
+                        <h3>AgriSense: Automated Irrigation System</h3>
+                        <p>An ESP32-based irrigation prototype for sustainable crop farming. A real-time clock schedules watering for 5:30 AM, while rain detection skips irrigation when rainfall is detected.</p>
+                        <div class="kp-project-role"><strong>Project focus:</strong> Explore how soil-moisture and rain sensors, a DS3231 real-time clock, and a relay-controlled pump can coordinate automated irrigation.</div>
+                        <div class="kp-project-stack"><span>ESP32</span><span>Arduino</span><span>DS3231 RTC</span><span>Soil-Moisture Sensor</span><span>Rain Sensor</span></div>
+                    </div>
+                </article>
+
+                <article class="kp-project-card">
                     <div class="kp-project-image">
                         <img src="<?php echo esc_url( $kp_images . 'esp32.jpg' ); ?>" alt="ESP32 electronics and sensor experiments" loading="lazy" decoding="async">
-                        <div class="kp-project-overlay"><span class="kp-project-category">EMBEDDED SYSTEMS</span><span class="kp-project-index">PROJECT_04</span></div>
+                        <div class="kp-project-overlay"><span class="kp-project-category">EMBEDDED SYSTEMS</span><span class="kp-project-index">PROJECT_05</span></div>
                     </div>
                     <div class="kp-project-info">
                         <div class="kp-project-meta"><span>INDIVIDUAL EXPERIMENTS</span><span>2026</span></div>

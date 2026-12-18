@@ -45,6 +45,22 @@ $featured_projects = [
         'image' => 'alub.png',
         'technologies' => ['Laravel', 'Inertia', 'React'],
     ],
+    [
+        'title' => 'Web and Mobile-Based Election System',
+        'objective' => 'Support Central Student Government and Student Body Organization elections at Opol Community College through a digital election workflow.',
+        'features' => 'Voter and candidate management, facial verification, mobile voting, automated vote counting, election monitoring, reports, and audit trails.',
+        'status' => 'Capstone project; the report records a SUS score of 79.5.',
+        'image' => 'OccElection.jpeg',
+        'technologies' => ['Web Platform', 'Mobile Voting', 'Facial Verification'],
+    ],
+    [
+        'title' => 'AgriSense: Automated Irrigation System',
+        'objective' => 'Support sustainable crop farming with scheduled irrigation and a rain-detection override.',
+        'features' => 'An ESP32-based prototype uses a soil-moisture sensor, rain sensor, real-time clock, and relay-controlled pump to automate watering.',
+        'status' => 'Research prototype described in the project report.',
+        'image' => 'Agrisense.jpeg',
+        'technologies' => ['ESP32', 'Arduino', 'DS3231 RTC', 'Soil-Moisture Sensor', 'Rain Sensor'],
+    ],
 ];
 
 $workflow = [
@@ -277,7 +293,7 @@ $portfolio_sections = [
                 <?php foreach ($featured_projects as $project) : ?>
                     <?php
                     $is_app_image = $project['image'] === 'app.jpeg';
-                    $is_showcase_image = $is_app_image || $project['image'] === 'alub.png';
+                    $is_showcase_image = $is_app_image || $project['image'] === 'alub.png' || $project['image'] === 'OccElection.jpeg' || $project['image'] === 'Agrisense.jpeg';
                     ?>
                     <a class="hub-project-card" href="<?php echo $projects_url; ?>">
                         <div class="hub-project-image<?php echo $is_showcase_image ? ' project-image-showcase' : ''; ?><?php echo $is_app_image ? ' project-image-app' : ''; ?>">

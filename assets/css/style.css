@@ -1657,6 +1657,79 @@ html { scroll-behavior: smooth; }
     .ft-top:hover i, .ft-nav a:hover, .ft-logo:hover { transform: none; }
 }
 
+/* ========================================
+   GLOBAL SMALL-SCREEN SAFEGUARDS
+======================================== */
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+main,
+section,
+article,
+header,
+footer,
+nav {
+    max-width: 100%;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    max-width: 100%;
+}
+
+input,
+textarea,
+select,
+button {
+    max-width: 100%;
+}
+
+@media (max-width: 480px) {
+    .container,
+    .hub-home .container,
+    .ft-wrap {
+        width: calc(100% - 32px);
+    }
+
+    .header-inner {
+        gap: 12px;
+    }
+
+    .brand {
+        gap: 8px;
+    }
+
+    .brand-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 11px;
+    }
+
+    .brand-text strong {
+        font-size: 17px;
+    }
+
+    .brand-text small {
+        max-width: 120px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .menu-toggle {
+        width: 42px;
+        height: 42px;
+        flex: 0 0 42px;
+    }
+}
+
 
 // diri nag sugod ang about us 
 
@@ -5960,6 +6033,28 @@ body .kerby-portfolio .kp-back-members:hover {
 @media (prefers-reduced-motion: reduce) {
     .about-page .about-team-photo,
     .about-page .about-team-photo img {
+        transition: none;
+    }
+}
+
+/* Consistent scroll reveals across every site page */
+.site-reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity .65s cubic-bezier(.2, .75, .25, 1),
+        transform .65s cubic-bezier(.2, .75, .25, 1);
+}
+
+.site-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-reveal,
+    .site-reveal.is-visible {
+        opacity: 1;
+        transform: none;
         transition: none;
     }
 }

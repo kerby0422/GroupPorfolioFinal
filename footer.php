@@ -41,13 +41,10 @@ $ft_contact = esc_url(home_url('/contact-us/'));
 
     function closeMenu() {
         nav.classList.remove('active');
+        nav.classList.remove('is-open');
         toggle.setAttribute('aria-expanded', 'false');
+        toggle.classList.remove('is-active');
     }
-
-    toggle.addEventListener('click', function () {
-        var open = nav.classList.toggle('active');
-        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
 
     nav.addEventListener('click', function (e) {
         if (e.target.closest('a')) closeMenu();

@@ -219,16 +219,42 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
+    /* ========================================
+       03. SITE-WIDE SECTION REVEALS
+    ======================================== */
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const pageSections = document.querySelectorAll("main > section");
+
+    if (!reducedMotion && pageSections.length && "IntersectionObserver" in window) {
+        const sectionObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("is-visible");
+                    sectionObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.08,
+            rootMargin: "0px 0px -36px 0px"
+        });
+
+        pageSections.forEach(function (section) {
+            section.classList.add("site-reveal");
+            sectionObserver.observe(section);
+        });
+    }
+
 
     /* ========================================
-       03. ENABLE SCROLL ANIMATIONS
+       04. ENABLE SCROLL ANIMATIONS
     ======================================== */
 
     document.documentElement.classList.add("js-motion");
 
 
     /* ========================================
-       04. SELECT ELEMENTS TO ANIMATE
+       05. SELECT ELEMENTS TO ANIMATE
     ======================================== */
 
     const revealElements = [
@@ -245,7 +271,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
     /* ========================================
-       05. ADD REVEAL ATTRIBUTES
+       06. ADD REVEAL ATTRIBUTES
     ======================================== */
 
     revealElements.forEach(function (selector) {
@@ -260,14 +286,14 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
     /* ========================================
-       06. GET ALL REVEAL ELEMENTS
+       07. GET ALL REVEAL ELEMENTS
     ======================================== */
 
     const elements = document.querySelectorAll("[data-reveal]");
 
 
     /* ========================================
-       07. BROWSER COMPATIBILITY
+       08. BROWSER COMPATIBILITY
     ======================================== */
 
     if (!("IntersectionObserver" in window)) {
@@ -284,7 +310,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
     /* ========================================
-       08. INTERSECTION OBSERVER
+       09. INTERSECTION OBSERVER
     ======================================== */
 
     const observer = new IntersectionObserver(
@@ -318,7 +344,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
     /* ========================================
-       09. OBSERVE ELEMENTS
+       10. OBSERVE ELEMENTS
     ======================================== */
 
     elements.forEach(function (element) {
